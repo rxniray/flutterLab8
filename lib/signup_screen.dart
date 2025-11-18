@@ -21,7 +21,6 @@ class SignupScreen extends StatelessWidget {
             const TextField(
               decoration: InputDecoration(
                 labelText: 'Your Name',
-                border: OutlineInputBorder(),
               ),
             ),
             const SizedBox(height: 20),
@@ -30,7 +29,6 @@ class SignupScreen extends StatelessWidget {
             const TextField(
               decoration: InputDecoration(
                 labelText: 'Login',
-                border: OutlineInputBorder(),
               ),
             ),
             const SizedBox(height: 20),
@@ -40,7 +38,6 @@ class SignupScreen extends StatelessWidget {
               obscureText: true,
               decoration: InputDecoration(
                 labelText: 'Password',
-                border: OutlineInputBorder(),
               ),
             ),
             const SizedBox(height: 30),
@@ -58,9 +55,6 @@ class SignupScreen extends StatelessWidget {
                   },
                 );
               },
-              style: ElevatedButton.styleFrom(
-                padding: const EdgeInsets.symmetric(vertical: 15),
-              ),
               child: const Text('Sign Up'),
             ),
             const SizedBox(height: 10),
@@ -70,6 +64,7 @@ class SignupScreen extends StatelessWidget {
               onPressed: () => {
                 Navigator.pop(context) // закриває поточний екран
               },
+              // 'style' видалено - тепер в темі
               child: const Text('Back to Login'),
             ),
           ],

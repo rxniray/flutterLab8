@@ -27,7 +27,6 @@ class ForgotPasswordScreen extends StatelessWidget {
               keyboardType: TextInputType.emailAddress,
               decoration: InputDecoration(
                 labelText: 'Login or Email',
-                border: OutlineInputBorder(),
               ),
             ),
             const SizedBox(height: 30),
@@ -45,14 +44,11 @@ class ForgotPasswordScreen extends StatelessWidget {
                   },
                 );
               },
-              style: ElevatedButton.styleFrom(
-                padding: const EdgeInsets.symmetric(vertical: 15),
-              ),
               child: const Text('Send Reset Link'),
             ),
             const SizedBox(height: 10),
 
-            // 3. Кнопка "Back"
+            // 3. кнопка "Back"
             OutlinedButton(
               onPressed: () => {
                 Navigator.pop(context) // повернення назад

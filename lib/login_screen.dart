@@ -32,7 +32,6 @@ class LoginScreen extends StatelessWidget {
               const TextField(
                 decoration: InputDecoration(
                   labelText: 'Login',
-                  border: OutlineInputBorder(),
                 ),
               ),
               const SizedBox(height: 20),
@@ -42,7 +41,6 @@ class LoginScreen extends StatelessWidget {
                 obscureText: true, // робить текст пароля невидимим
                 decoration: InputDecoration(
                   labelText: 'Password',
-                  border: OutlineInputBorder(),
                 ),
               ),
               const SizedBox(height: 30),
@@ -60,9 +58,6 @@ class LoginScreen extends StatelessWidget {
                     },
                   )
                 },
-                style: ElevatedButton.styleFrom(
-                  padding: const EdgeInsets.symmetric(vertical: 15),
-                ),
                 child: const Text('Login'),
               ),
               const SizedBox(height: 10),
